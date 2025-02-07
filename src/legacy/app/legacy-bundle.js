@@ -1,6 +1,10 @@
-// Include all legacy app files in the correct order
-require('./app.js');
-require('./controllers/main.controller.js');
-require('./controllers/about.controller.js');
-require('./controllers/contact.controller.js');
+// Import dependencies
+import 'angular';
+import 'angular-route';
+
+// Import application files
+import './app.js';
+import './controllers/mainController.js';
+import './controllers/aboutController.js';
+import './controllers/contactController.js';
 // Add any other legacy files here 
